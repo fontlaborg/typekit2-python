@@ -21,4 +21,3 @@ this_file: DEPENDENCIES.md
 
 - `pytest` and `pytest-cov`: offline contract tests and coverage enforcement.
 - `ruff`: formatting and static lint checks.
-

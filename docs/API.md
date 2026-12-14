@@ -14,21 +14,21 @@ Form bodies follow Adobe’s [parameter encoding](https://fonts.adobe.com/docs/a
 
 ## Client methods
 
-| Python method | HTTP endpoint | Notes |
-|---|---|---|
-| `list_kits()` | `GET kits` | Authenticated user’s kits |
-| `get_kit(id)` | `GET kits/:kit` | Current draft |
-| `get_published_kit(id)` | `GET kits/:kit/published` | CDN-published version |
-| `create_kit(...)` | `POST kits` | Creates a draft |
-| `update_kit(...)` | `POST kits/:kit` | Supplied fields replace their current values |
-| `remove_kit(id)` | `DELETE kits/:kit` | Permanent deletion |
-| `publish_kit(id)` | `POST kits/:kit/publish` | Asynchronous publish |
-| `add_font(...)` | `POST kits/:kit/families/:family` | Adds or replaces one family |
-| `remove_font(...)` | `DELETE kits/:kit/families/:family` | Removes one family |
-| `get_font_family(id)` | `GET families/:family` | IDs and slugs are accepted by Adobe |
-| `get_font_variations(id)` | `GET families/:family` | Extracts FVD codes from the response |
-| `list_libraries()` | `GET libraries` | Available font libraries |
-| `get_library(...)` | `GET libraries/:library` | Supports `page` and `per_page` |
+| Python method             | HTTP endpoint                       | Notes                                        |
+| ------------------------- | ----------------------------------- | -------------------------------------------- |
+| `list_kits()`             | `GET kits`                          | Authenticated user’s kits                    |
+| `get_kit(id)`             | `GET kits/:kit`                     | Current draft                                |
+| `get_published_kit(id)`   | `GET kits/:kit/published`           | CDN-published version                        |
+| `create_kit(...)`         | `POST kits`                         | Creates a draft                              |
+| `update_kit(...)`         | `POST kits/:kit`                    | Supplied fields replace their current values |
+| `remove_kit(id)`          | `DELETE kits/:kit`                  | Permanent deletion                           |
+| `publish_kit(id)`         | `POST kits/:kit/publish`            | Asynchronous publish                         |
+| `add_font(...)`           | `POST kits/:kit/families/:family`   | Adds or replaces one family                  |
+| `remove_font(...)`        | `DELETE kits/:kit/families/:family` | Removes one family                           |
+| `get_font_family(id)`     | `GET families/:family`              | IDs and slugs are accepted by Adobe          |
+| `get_font_variations(id)` | `GET families/:family`              | Extracts FVD codes from the response         |
+| `list_libraries()`        | `GET libraries`                     | Available font libraries                     |
+| `get_library(...)`        | `GET libraries/:library`            | Supports `page` and `per_page`               |
 
 ## Safe CLI workflows
 

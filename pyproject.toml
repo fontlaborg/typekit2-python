@@ -6,25 +6,19 @@ description = "Modern Python client and CLI for the Adobe Fonts (Typekit) API"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [
-    { name = "Suchan Lee", email = "lee.suchan@gmail.com" },
-]
+authors = [{ name = "Suchan Lee", email = "lee.suchan@gmail.com" }]
 requires-python = ">=3.10"
-dependencies = [
-    "fire>=0.7.1",
-    "python-dotenv>=1.2.3",
-    "requests>=2.32.5",
-]
+dependencies = ["fire>=0.7.1", "python-dotenv>=1.2.3", "requests>=2.32.5"]
 keywords = ["adobe-fonts", "typekit", "api", "cli"]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Programming Language :: Python :: 3.14",
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
 ]
 
 [project.urls]
@@ -56,23 +50,19 @@ packages = ["typekit2"]
 
 [tool.hatch.build.targets.sdist]
 include = [
-    "typekit2",
-    "tests",
-    "docs",
-    "*.md",
-    "*.toml",
-    "*.lock",
-    "*.sh",
-    "LICENSE",
-    ".env.example",
+  "typekit2",
+  "tests",
+  "docs",
+  "*.md",
+  "*.toml",
+  "*.lock",
+  "*.sh",
+  "LICENSE",
+  ".env.example",
 ]
 
 [dependency-groups]
-dev = [
-    "pytest>=9.0",
-    "pytest-cov>=7.0",
-    "ruff>=0.14",
-]
+dev = ["pytest>=9.0", "pytest-cov>=7.0", "ruff>=0.14"]
 
 [tool.pytest.ini_options]
 addopts = "-ra --strict-markers --cov=typekit2 --cov-report=term-missing --cov-fail-under=80"
